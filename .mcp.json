@@ -22,6 +22,15 @@
     "Google_Drive": {
       "type": "http",
       "url": "${GOOGLE_DRIVE_MCP_URL}"
+    },
+    "novamira-claude-mochirond": {
+      "command": "npx",
+      "args": ["-y", "@automattic/mcp-wordpress-remote@latest"],
+      "env": {
+        "WP_API_URL": "https://claude.mochirondev.com/wp-json/mcp/novamira",
+        "WP_API_USERNAME": "aravinda.art@gmail.com",
+        "WP_API_PASSWORD": "BDFTv6rdUUipVGVMyAJVgdqo"
+      }
     }
   }
 }
