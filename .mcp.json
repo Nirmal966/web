@@ -1,0 +1,27 @@
+{
+  "mcpServers": {
+    "github": {
+      "type": "http",
+      "url": "https://api.githubcopilot.com/mcp/",
+      "headers": {
+        "Authorization": "Bearer ${GITHUB_MCP_TOKEN}"
+      }
+    },
+    "Canva": {
+      "type": "http",
+      "url": "https://mcp.canva.com/mcp"
+    },
+    "Gmail": {
+      "type": "http",
+      "url": "${GMAIL_MCP_URL}"
+    },
+    "Google_Calendar": {
+      "type": "http",
+      "url": "${GOOGLE_CALENDAR_MCP_URL}"
+    },
+    "Google_Drive": {
+      "type": "http",
+      "url": "${GOOGLE_DRIVE_MCP_URL}"
+    }
+  }
+}
